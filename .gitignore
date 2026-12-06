@@ -22,3 +22,8 @@ ui/static/css/output.css
 
 # Env files
 .env
+
+# Local data and test artifacts
+opspilot.db
+coverage.out
+.env
